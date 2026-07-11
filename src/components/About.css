@@ -1,3 +1,7 @@
+/* =======================================================
+   ABOUT SECTION
+======================================================= */
+
 .about{
 
     min-height:100vh;
@@ -6,86 +10,75 @@
     flex-direction:column;
     justify-content:center;
 
-    padding:140px 8%;
+    padding:120px 0;
 
 }
 
-/* ========== TITLE ========== */
+/* =======================================================
+   TITLE
+======================================================= */
 
 .section-title{
 
     text-align:center;
 
-    font-size:3.6rem;
+    font-size:3.8rem;
 
-    color:#ffffff;
+    color:white;
 
     margin-bottom:70px;
 
+    letter-spacing:1px;
+
     text-shadow:
-        0 0 8px white,
-        0 0 18px #a8ecff,
-        0 0 35px rgba(0,180,255,.30);
+        0 0 10px rgba(255,255,255,.8),
+        0 0 20px rgba(120,220,255,.35);
 
 }
 
-/* ========== MAIN CARD ========== */
+/* =======================================================
+   MAIN CONTAINER
+======================================================= */
 
 .about-container{
+
+    width:100%;
+    max-width:1350px;
+
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+
+    gap:80px;
+
+    padding:70px;
 
     position:relative;
 
     overflow:hidden;
 
-    display:flex;
-
-    align-items:center;
-
-    gap:90px;
-
-    max-width:1200px;
-
-    margin:auto;
-
-    width:100%;
-
-    padding:55px;
-
-    border-radius:34px;
+    border-radius:35px;
 
     background:
-
         linear-gradient(
-
-            160deg,
-
-            rgba(235,248,255,.35),
-
-            rgba(180,225,255,.18),
-
-            rgba(160,210,255,.12)
-
+            to bottom,
+            rgba(255,255,255,.28),
+            rgba(170,210,255,.14) 28%,
+            rgba(120,170,220,.10)
         );
 
     backdrop-filter:blur(30px);
-
     -webkit-backdrop-filter:blur(30px);
 
-    border:1px solid rgba(185,235,255,.85);
+    border:1px solid rgba(255,255,255,.55);
 
     box-shadow:
+        inset 0 2px 2px rgba(255,255,255,.55),
+        0 15px 40px rgba(0,0,0,.25),
+        0 0 25px rgba(80,180,255,.15);
 
-        0 18px 40px rgba(0,120,255,.18),
-
-        0 0 80px rgba(100,210,255,.15),
-
-        inset 0 2px 3px rgba(255,255,255,.75),
-
-        inset 0 -1px 2px rgba(255,255,255,.20);
-
-    transition:.4s;
-
-    animation:float 6s ease-in-out infinite;
+    transition:.35s;
 
 }
 
@@ -95,7 +88,9 @@
 
 }
 
-/* ========== TOP REFLECTION ========== */
+/* =======================================================
+   GLOSS
+======================================================= */
 
 .about-container::after{
 
@@ -104,28 +99,25 @@
     position:absolute;
 
     top:0;
-
     left:0;
 
     width:100%;
-
-    height:22%;
+    height:25%;
 
     background:
-
         linear-gradient(
-
             to bottom,
-
-            rgba(255,255,255,.25),
-
+            rgba(255,255,255,.28),
             transparent
-
         );
+
+    pointer-events:none;
 
 }
 
-/* ========== MOVING SHINE ========== */
+/* =======================================================
+   SHINE
+======================================================= */
 
 .about-container::before{
 
@@ -134,25 +126,17 @@
     position:absolute;
 
     left:-120%;
-
     top:0;
 
-    width:40%;
-
+    width:45%;
     height:100%;
 
     background:
-
         linear-gradient(
-
             90deg,
-
             transparent,
-
-            rgba(255,255,255,.25),
-
+            rgba(255,255,255,.18),
             transparent
-
         );
 
 }
@@ -161,73 +145,40 @@
 
     left:170%;
 
-    transition:1.2s;
+    transition:1.4s;
 
 }
 
-/* ========== PROFILE ========== */
+/* =======================================================
+   PROFILE
+======================================================= */
 
 .about-image{
 
-    flex:1;
+    flex:0 0 360px;
 
     display:flex;
-
     justify-content:center;
-
-    position:relative;
-
-}
-
-.about-image::after{
-
-    content:"";
-
-    position:absolute;
-
-    top:20px;
-
-    width:220px;
-
-    height:80px;
-
-    border-radius:100px;
-
-    background:
-
-        linear-gradient(
-
-            to bottom,
-
-            rgba(255,255,255,.35),
-
-            transparent
-
-        );
+    align-items:center;
 
 }
 
 .about-image img{
 
     width:340px;
-
     height:340px;
 
     object-fit:cover;
 
     border-radius:50%;
 
-    border:5px solid rgba(255,255,255,.70);
+    border:5px solid rgba(255,255,255,.9);
 
     box-shadow:
+        0 0 18px rgba(255,255,255,.6),
+        0 0 45px rgba(120,220,255,.45);
 
-        0 0 20px white,
-
-        0 0 40px #8fdfff,
-
-        0 0 90px rgba(90,180,255,.35);
-
-    transition:.4s;
+    transition:.35s;
 
 }
 
@@ -237,45 +188,50 @@
 
 }
 
-/* ========== CONTENT ========== */
+/* =======================================================
+   CONTENT
+======================================================= */
 
 .about-content{
 
-    flex:2;
+    flex:1;
+
+    max-width:760px;
 
 }
 
 .about-content h3{
 
-    color:#53b2ff;
-
     font-size:2rem;
 
-    margin-bottom:8px;
+    color:#5eb4ff;
+
+    margin-bottom:10px;
 
 }
 
 .about-content h1{
 
+    font-size:3.3rem;
+
     color:white;
 
-    font-size:3rem;
+    white-space:nowrap;
 
-    margin-bottom:5px;
+    margin-bottom:8px;
 
     text-shadow:
-
-        0 0 10px rgba(255,255,255,.5);
+        0 0 8px rgba(255,255,255,.45);
 
 }
 
 .subtitle{
 
-    color:#d7f5ff;
+    color:#d9efff;
 
     font-weight:600;
 
-    margin-bottom:15px;
+    margin-bottom:18px;
 
 }
 
@@ -287,19 +243,23 @@
 
     font-style:italic;
 
-    margin-bottom:25px;
+    margin-bottom:30px;
 
 }
 
 .about-content p{
 
-    color:#eef8ff;
+    color:#eef6ff;
 
     line-height:1.9;
 
+    margin-bottom:18px;
+
 }
 
-/* ========== QUICK INFO ========== */
+/* =======================================================
+   QUICK INFO
+======================================================= */
 
 .quick-info{
 
@@ -309,7 +269,7 @@
 
     gap:15px;
 
-    margin:30px 0;
+    margin:35px 0;
 
 }
 
@@ -317,9 +277,13 @@
 
     margin:0;
 
-    padding:10px 18px;
+    padding:10px 20px;
 
     border-radius:999px;
+
+    color:#005ea0;
+
+    font-weight:600;
 
     background:
 
@@ -327,17 +291,53 @@
 
             to bottom,
 
-            rgba(255,255,255,.55),
+            rgba(255,255,255,.75),
 
-            rgba(255,255,255,.25)
+            rgba(210,235,255,.55)
 
         );
 
-    border:1px solid rgba(255,255,255,.7);
+    border:1px solid rgba(255,255,255,.9);
 
-    color:#005d95;
+    box-shadow:
 
-    font-weight:700;
+        inset 0 2px 2px rgba(255,255,255,.7),
+
+        0 4px 10px rgba(0,120,255,.15);
+
+}
+
+/* =======================================================
+   EDUCATION CARD
+======================================================= */
+
+.info-card{
+
+    width:65%;
+
+    min-width:450px;
+
+    margin:35px 0;
+
+    padding:25px;
+
+    border-radius:22px;
+
+    background:
+
+        linear-gradient(
+
+            to bottom,
+
+            rgba(255,255,255,.28),
+
+            rgba(170,210,255,.14)
+
+        );
+
+    border:1px solid rgba(255,255,255,.65);
+
+    backdrop-filter:blur(18px);
 
     box-shadow:
 
@@ -345,81 +345,23 @@
 
 }
 
-/* ========== EDUCATION ========== */
-
-.info-card{
-
-    position:relative;
-
-    overflow:hidden;
-
-    max-width:560px;
-
-    margin:35px 0;
-
-    padding:22px;
-
-    border-radius:24px;
-
-    background:rgba(255,255,255,.18);
-
-    backdrop-filter:blur(20px);
-
-    border:1px solid rgba(255,255,255,.55);
-
-    box-shadow:
-
-        inset 0 2px 2px rgba(255,255,255,.4);
-
-}
-
-.info-card::before{
-
-    content:"";
-
-    position:absolute;
-
-    top:0;
-
-    left:0;
-
-    width:100%;
-
-    height:35%;
-
-    background:
-
-        linear-gradient(
-
-            to bottom,
-
-            rgba(255,255,255,.20),
-
-            transparent
-
-        );
-
-}
-
 .info-card h4{
 
-    position:relative;
+    margin-bottom:14px;
 
     color:white;
-
-    margin-bottom:15px;
 
 }
 
 .info-card p{
 
-    position:relative;
-
     margin-bottom:8px;
 
 }
 
-/* ========== SKILLS ========== */
+/* =======================================================
+   SKILLS
+======================================================= */
 
 .skills{
 
@@ -427,9 +369,11 @@
 
     flex-wrap:wrap;
 
-    gap:15px;
+    gap:14px;
 
-    margin-top:30px;
+    max-width:620px;
+
+    margin-top:20px;
 
 }
 
@@ -439,6 +383,12 @@
 
     border-radius:999px;
 
+    font-size:.95rem;
+
+    font-weight:600;
+
+    color:white;
+
     background:
 
         linear-gradient(
@@ -447,25 +397,21 @@
 
             #ffffff,
 
-            #d7f3ff 20%,
+            #bfe8ff,
 
-            #7ccfff 70%,
-
-            #4da9ff
+            #61b7ff
 
         );
 
-    color:white;
+    color:#005ea0;
 
-    font-weight:600;
-
-    border:1px solid rgba(255,255,255,.85);
+    border:1px solid rgba(255,255,255,.9);
 
     box-shadow:
 
-        inset 0 2px 3px rgba(255,255,255,.8),
+        inset 0 2px 2px rgba(255,255,255,.8),
 
-        0 5px 15px rgba(0,120,255,.25);
+        0 6px 14px rgba(0,120,255,.18);
 
     transition:.3s;
 
@@ -473,41 +419,21 @@
 
 .skills span:hover{
 
-    transform:
+    transform:translateY(-4px);
 
-        translateY(-4px)
+    box-shadow:
 
-        scale(1.05);
+        inset 0 2px 2px rgba(255,255,255,.8),
 
-}
-
-/* ========== FLOAT ANIMATION ========== */
-
-@keyframes float{
-
-    0%{
-
-        transform:translateY(0);
-
-    }
-
-    50%{
-
-        transform:translateY(-6px);
-
-    }
-
-    100%{
-
-        transform:translateY(0);
-
-    }
+        0 10px 20px rgba(0,120,255,.3);
 
 }
 
-/* ========== MOBILE ========== */
+/* =======================================================
+   RESPONSIVE
+======================================================= */
 
-@media(max-width:1000px){
+@media(max-width:1100px){
 
     .about-container{
 
@@ -515,13 +441,19 @@
 
         text-align:center;
 
-        gap:40px;
+        gap:50px;
 
     }
 
     .about-content{
 
-        text-align:center;
+        max-width:100%;
+
+    }
+
+    .about-content h1{
+
+        white-space:normal;
 
     }
 
@@ -535,13 +467,38 @@
 
         justify-content:center;
 
+        margin:auto;
+
+    }
+
+    .info-card{
+
+        width:100%;
+
+        min-width:0;
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .section-title{
+
+        font-size:2.8rem;
+
     }
 
     .about-image img{
 
-        width:250px;
+        width:260px;
+        height:260px;
 
-        height:250px;
+    }
+
+    .about-content h1{
+
+        font-size:2.4rem;
 
     }
 

@@ -4,16 +4,28 @@ function About() {
   return (
     <section id="about" className="about">
 
-      <h2 className="section-title">About Me</h2>
+      {/* ========== TITLE ========== */}
+
+      <h2 className="section-title">
+        About Me
+      </h2>
+
+      {/* ========== MAIN CONTAINER ========== */}
 
       <div className="about-container">
 
+        {/* ========== PROFILE IMAGE ========== */}
+
         <div className="about-image">
+
           <img
             src="/profile.jpg"
             alt="Dustin Elijah Mercado"
           />
+
         </div>
+
+        {/* ========== CONTENT ========== */}
 
         <div className="about-content">
 
@@ -26,23 +38,32 @@ function About() {
           </p>
 
           <p className="quote">
-            "Learning one project at a time."
+            "SIX SEVEEEEN."
           </p>
 
           <p>
-            Hi! I'm Dustin Elijah Mercado, a first-year Bachelor of Science in
-            Information Technology student at National University.
+            Hi! I'm Dustin Elijah Mercado, a first-year Bachelor of Science
+            in Information Technology student at National University.
           </p>
 
           <p>
-            I enjoy creating websites, exploring new technologies, and building
-            projects that help me improve my skills as a future software
-            developer.
+            I'm passionate about creating websites, learning new technologies,
+            and continuously improving my programming skills through projects.
+            During my first year, I explored Java, HTML, CSS, JavaScript,
+            React, Git, and PostgreSQL while building applications for school
+            and personal practice.
           </p>
+
+          <p>
+            Outside programming, I enjoy playing guitar, piano,
+            gaming, and learning anything related to technology.
+            I enjoy challenging myself by creating projects that
+            help me become a better software developer.
+          </p>
+
+          {/* ========== QUICK INFO ========== */}
 
           <div className="quick-info">
-
-            <p>📍 Philippines</p>
 
             <p>🎓 BSIT Student</p>
 
@@ -53,6 +74,8 @@ function About() {
             <p>🎮 Gaming</p>
 
           </div>
+
+          {/* ========== EDUCATION ========== */}
 
           <div className="info-card">
 
@@ -65,6 +88,8 @@ function About() {
             <p>First-Year Student</p>
 
           </div>
+
+          {/* ========== SKILLS ========== */}
 
           <div className="skills">
 

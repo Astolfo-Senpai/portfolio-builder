@@ -1,77 +1,120 @@
 import "./Contact.css";
+
 import {
-  FaGithub,
-  FaFacebook,
-  FaEnvelope,
-  FaDiscord,
+    FaGithub,
+    FaFacebook,
 } from "react-icons/fa";
 
+import { SiRoblox } from "react-icons/si";
+
 function Contact() {
-  return (
-    <section id="contact" className="contact">
-      <h2>Let's Connect</h2>
 
-      <p className="contact-text">
-        Feel free to reach out if you'd like to connect, collaborate,
-        or simply chat about programming, technology, or music!
-      </p>
+    return (
 
-      <div className="contact-icons">
-        <a
-          href="https://github.com/Astolfo-Senpai"
-          target="_blank"
-          rel="noreferrer"
+        <section
+            id="contact"
+            className="contact"
         >
-          <FaGithub />
-        </a>
 
-        <a
-          href="https://www.facebook.com/dustinelijah.mercado"
-          target="_blank"
-          rel="noreferrer"
-        >
-          <FaFacebook />
-        </a>
+            {/* ========== WINDOW ========== */}
 
-        <a href="mailto:dustinelijah.mercado@gmail.com">
-          <FaEnvelope />
-        </a>
-      </div>
+            <div className="contact-window">
 
-            <div className="contact-cards">
+                {/* ========== TITLE BAR ========== */}
 
-        <div className="discord-card">
+                <div className="window-titlebar">
 
-            <img
-            src="/discord.jpg"
-            alt="Dustin Elijah Mercado"
-            className="discord-profile"
-            />
+                    <span>📇 Contact Center</span>
 
-            <div className="discord-info">
-            <h3>Dustin Elijah Mercado</h3>
+                    <div className="window-buttons">
 
-            <p>@32sabers</p>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                </div>
+
+                {/* ========== CONTENT ========== */}
+
+                <div className="contact-content">
+
+                    {/* ========== TITLE ========== */}
+
+                    <h2>Let's Connect</h2>
+
+                    {/* ========== DESCRIPTION ========== */}
+
+                    <p className="contact-description">
+
+                        Thanks for visiting my portfolio.
+
+                        Whether you'd like to collaborate, discuss programming,
+                        web development, technology, music, or simply say hello,
+                        feel free to reach out through any of the platforms below.
+
+                    </p>
+
+                    {/* ========== SOCIAL GRID ========== */}
+
+                    <div className="social-grid">
+
+                        <a
+                            href="https://github.com/Astolfo-Senpai"
+                            target="_blank"
+                            rel="noreferrer"
+                            className="social-card"
+                        >
+
+                            <FaGithub />
+
+                            <h4>GitHub</h4>
+
+                            <span>Astolfo-Senpai</span>
+
+                        </a>
+
+                        <a
+                            href="https://www.facebook.com/dustinelijah.mercado"
+                            target="_blank"
+                            rel="noreferrer"
+                            className="social-card"
+                        >
+
+                            <FaFacebook />
+
+                            <h4>Facebook</h4>
+
+                            <span>Dustin Elijah Mercado</span>
+
+                        </a>
+
+                        <a
+                            href="https://www.roblox.com/users/1314400004/profile"
+                            target="_blank"
+                            rel="noreferrer"
+                            className="social-card"
+                        >
+
+                            <SiRoblox />
+
+                            <h4>Roblox</h4>
+
+                            <span>Monsun</span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
             </div>
 
-        </div>
+        </section>
 
-        <div className="learning-card">
+    );
 
-            <h3>📚 Currently Learning</h3>
-
-            <ul>
-            <li>⚛ React</li>
-            <li>☕ Java</li>
-            <li>🐘 PostgreSQL</li>
-            <li>🌐 Responsive Web Design</li>
-            </ul>
-
-        </div>
-
-        </div>
-    </section>
-  );
 }
 
-export default Contact;
+export default Contact

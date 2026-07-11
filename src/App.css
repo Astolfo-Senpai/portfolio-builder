@@ -1,101 +1,232 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
 }
 
 body{
-    background:
-        linear-gradient(
-            135deg,
-            #252932,
-            #2d333d,
-            #1e2127
-        );
+
+    font-family:
+        "Segoe UI",
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
 
     color:white;
+
+    overflow-x:hidden;
+
+    background:
+        radial-gradient(circle at top,#5f728b 0%,transparent 35%),
+        radial-gradient(circle at bottom,#3b4a5d 0%,transparent 35%),
+        linear-gradient(
+            180deg,
+            #424c5d,
+            #363d4a,
+            #2d333d,
+            #252932
+        );
+
+    background-attachment:fixed;
+
 }
 
-main{
+/* ========== ROOT ========== */
+
+#root{
+
     width:100%;
-}
 
-.hero{
     min-height:100vh;
 
+}
+
+/* ========== MAIN CONTENT ========== */
+
+main{
+
+    width:100%;
+
     display:flex;
+
     flex-direction:column;
 
-    justify-content:center;
     align-items:center;
 
-    text-align:center;
-
-    padding:0 20px;
 }
 
-.hero h1 {
-  font-size: 3rem;
-}
-
-.hero h3 {
-  color: #4f8cff;
-  margin: 10px 0;
-}
-
-.hero p {
-  width: 700px;
-  max-width: 90%;
-  margin: 20px 0;
-}
-
-.btn {
-  text-decoration: none;
-  background: #4f8cff;
-  color: white;
-  padding: 12px 25px;
-  border-radius: 10px;
-}
+/* ========== SECTION ========== */
 
 section{
 
-    animation:fadeUp .8s ease;
+    width:min(1250px,92%);
+
+    padding:120px 0;
+
+    animation:fadeUp .9s ease;
 
 }
+
+/* ========== SECTION TITLE ========== */
+
+.section-title{
+
+    text-align:center;
+
+    font-size:3.4rem;
+
+    color:white;
+
+    margin-bottom:70px;
+
+    letter-spacing:1px;
+
+    text-shadow:
+        0 0 12px rgba(255,255,255,.7),
+        0 0 30px rgba(120,220,255,.45);
+
+}
+
+/* ========== AERO PANEL ========== */
+
+.aero-panel{
+
+    background:rgba(255,255,255,.14);
+
+    backdrop-filter:blur(28px);
+    -webkit-backdrop-filter:blur(28px);
+
+    border:1px solid rgba(255,255,255,.5);
+
+    border-radius:30px;
+
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,.45),
+        0 15px 35px rgba(0,0,0,.25),
+        0 0 30px rgba(90,180,255,.15);
+
+}
+
+/* ========== AERO BUTTON ========== */
+
+.aero-button{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:12px 26px;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    color:#005fa3;
+
+    font-weight:700;
+
+    background:
+
+        linear-gradient(
+
+            to bottom,
+
+            #ffffff,
+
+            #d7efff,
+
+            #8dd7ff
+
+        );
+
+    border:1px solid rgba(255,255,255,.8);
+
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,.8),
+        0 8px 16px rgba(0,120,255,.25);
+
+    transition:.3s;
+
+}
+
+.aero-button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,.8),
+        0 14px 22px rgba(0,160,255,.35);
+
+}
+
+/* ========== FADE UP ANIMATION ========== */
 
 @keyframes fadeUp{
 
-from{
+    from{
 
-opacity:0;
-transform:translateY(30px);
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
 
 }
 
-to{
+/*========== SCROLLBAR ==========*/
 
-opacity:1;
-transform:translateY(0);
+::-webkit-scrollbar{
+
+    width:12px;
 
 }
 
+::-webkit-scrollbar-track{
+
+    background:#323845;
+
 }
 
-.section h2 {
-  text-align: center;
-  margin-bottom: 40px;
+::-webkit-scrollbar-thumb{
+
+    border-radius:20px;
+
+    background:
+
+        linear-gradient(
+            to bottom,
+            #d6f4ff,
+            #7fcfff,
+            #58a8ff
+        );
+
 }
 
-.card,
-.blog-post {
-  background: #343944;
-  padding: 25px;
-  border-radius: 15px;
-  margin-bottom: 25px;
-}
+::-webkit-scrollbar-thumb:hover{
 
-footer {
-  text-align: center;
-  padding: 30px;
+    background:
+
+        linear-gradient(
+            to bottom,
+            #ffffff,
+            #8bdcff,
+            #5db6ff
+        );
+
 }

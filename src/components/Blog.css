@@ -1,0 +1,287 @@
+.blog{
+
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    padding:140px 8%;
+
+}
+
+/* ========== TITLE ========== */
+
+.blog .section-title{
+
+    text-align:center;
+
+    font-size:3.5rem;
+
+    color:white;
+
+    margin-bottom:80px;
+
+    text-shadow:
+
+        0 0 8px white,
+
+        0 0 18px #a8ecff,
+
+        0 0 35px rgba(0,180,255,.30);
+
+}
+
+/* ========== TIMELINE ========== */
+
+.timeline{
+
+    position:relative;
+
+    max-width:1000px;
+
+    margin:auto;
+
+    padding-left:60px;
+
+}
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:16px;
+
+    top:0;
+
+    width:4px;
+
+    height:100%;
+
+    border-radius:20px;
+
+    background:
+
+        linear-gradient(
+
+            to bottom,
+
+            #9ce8ff,
+
+            #4da8ff,
+
+            #6ed8ff
+
+        );
+
+    box-shadow:
+
+        0 0 15px rgba(0,180,255,.45);
+
+}
+
+/* ========== ITEM ========== */
+
+.timeline-item{
+
+    position:relative;
+
+    margin-bottom:60px;
+
+}
+
+/* ========== DOT ========== */
+
+.timeline-dot{
+
+    position:absolute;
+
+    left:-52px;
+
+    top:45px;
+
+    width:24px;
+
+    height:24px;
+
+    border-radius:50%;
+
+    background:white;
+
+    border:5px solid #66c8ff;
+
+    box-shadow:
+
+        0 0 20px rgba(120,220,255,.8);
+
+}
+
+/* ========== CARD ========== */
+
+.timeline-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:30px;
+
+    border-radius:30px;
+
+    background:
+
+        linear-gradient(
+
+            160deg,
+
+            rgba(235,248,255,.30),
+
+            rgba(170,220,255,.18)
+
+        );
+
+    backdrop-filter:blur(30px);
+
+    -webkit-backdrop-filter:blur(30px);
+
+    border:1px solid rgba(255,255,255,.65);
+
+    box-shadow:
+
+        0 18px 35px rgba(0,120,255,.15),
+
+        inset 0 2px 3px rgba(255,255,255,.6);
+
+    transition:.35s;
+
+}
+
+.timeline-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:28%;
+
+    background:
+
+        linear-gradient(
+
+            to bottom,
+
+            rgba(255,255,255,.22),
+
+            transparent
+
+        );
+
+}
+
+.timeline-card:hover{
+
+    transform:translateX(12px);
+
+    box-shadow:
+
+        0 25px 40px rgba(0,160,255,.25),
+
+        inset 0 2px 3px rgba(255,255,255,.75);
+
+}
+
+/* ========== DATE ========== */
+
+.timeline-date{
+
+    display:inline-block;
+
+    margin-bottom:12px;
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+    background:
+
+        linear-gradient(
+
+            to bottom,
+
+            #ffffff,
+
+            #d5f4ff,
+
+            #8dd8ff
+
+        );
+
+    color:#005d91;
+
+    font-weight:700;
+
+    font-size:.9rem;
+
+}
+
+/* ========== HEADINGS ========== */
+
+.timeline-card h3{
+
+    color:white;
+
+    font-size:1.7rem;
+
+    margin-bottom:15px;
+
+    text-shadow:
+
+        0 0 8px rgba(255,255,255,.35);
+
+}
+
+.timeline-card p{
+
+    color:#eef8ff;
+
+    line-height:1.9;
+
+}
+
+/* ========== MOBILE ========== */
+
+@media(max-width:900px){
+
+    .timeline{
+
+        padding-left:0;
+
+    }
+
+    .timeline::before{
+
+        display:none;
+
+    }
+
+    .timeline-dot{
+
+        display:none;
+
+    }
+
+    .timeline-card{
+
+        margin-bottom:35px;
+
+    }
+
+}

@@ -1,0 +1,211 @@
+.contact{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:120px 20px;
+}
+
+/* ---------- Heading ---------- */
+
+.contact h2{
+    font-size:3.2rem;
+    margin-bottom:20px;
+}
+
+.contact-text{
+    width:650px;
+    max-width:90%;
+    text-align:center;
+    color:#cfcfcf;
+    line-height:1.8;
+    font-size:1.05rem;
+}
+
+/* ---------- Social Icons ---------- */
+
+.contact-icons{
+    display:flex;
+    gap:30px;
+    margin:45px 0;
+}
+
+.contact-icons a{
+    width:70px;
+    height:70px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#343944;
+
+    color:white;
+    font-size:2rem;
+
+    text-decoration:none;
+
+    transition:all .3s ease;
+}
+
+.contact-icons a:hover{
+    background:#4f8cff;
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(79,140,255,.35);
+}
+
+/* ---------- Cards Container ---------- */
+
+.contact-cards{
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    width:100%;
+    max-width:850px;
+}
+
+/* ---------- Shared Card Style ---------- */
+
+.discord-card,
+.learning-card{
+
+    flex:1;
+    min-width:320px;
+    min-height:220px;
+
+    background:#343944;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    padding:25px;
+
+    transition:all .3s ease;
+
+}
+
+.discord-card:hover,
+.learning-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#4f8cff;
+
+    box-shadow:0 12px 30px rgba(79,140,255,.25);
+
+}
+
+/* ---------- Discord Card ---------- */
+
+.discord-card{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+
+.discord-profile{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #4f8cff;
+
+    box-shadow:0 0 15px rgba(79,140,255,.4);
+
+    flex-shrink:0;
+
+}
+
+.discord-info{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.discord-info h3{
+    margin:0;
+    font-size:1.5rem;
+}
+
+.discord-info p{
+    margin:8px 0;
+    color:#4f8cff;
+    font-weight:600;
+}
+
+.discord-info small{
+    color:#cfcfcf;
+    line-height:1.5;
+}
+
+/* ---------- Learning Card ---------- */
+
+.learning-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.learning-card h3{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:1.5rem;
+}
+
+.learning-card ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.learning-card li{
+
+    margin:15px 0;
+
+    text-align:center;
+
+    font-size:1rem;
+
+    color:#e4e4e4;
+
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:768px){
+
+    .contact h2{
+        font-size:2.5rem;
+    }
+
+    .contact-text{
+        font-size:.95rem;
+    }
+
+    .contact-cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .discord-card,
+    .learning-card{
+        width:100%;
+        max-width:400px;
+    }
+
+}

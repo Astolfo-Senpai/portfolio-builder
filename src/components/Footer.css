@@ -1,0 +1,37 @@
+footer{
+
+    padding:70px 20px;
+
+    text-align:center;
+
+    background:#2d323c;
+
+    margin-top:80px;
+
+}
+
+footer h3{
+
+    font-size:2rem;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    color:#cfcfcf;
+
+    margin:12px 0;
+
+}
+
+footer hr{
+
+    width:250px;
+
+    margin:30px auto;
+
+    border:.5px solid #4f8cff;
+
+}

@@ -1,0 +1,156 @@
+.about {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 120px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 60px;
+    color: white;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    background: #343944;
+
+    border-radius: 20px;
+    padding: 50px;
+
+    box-shadow: 0 15px 30px rgba(0,0,0,.3);
+
+    transition: .3s;
+}
+
+.about-container:hover{
+    transform: translateY(-5px);
+}
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-image img {
+    width: 320px;
+    height: 320px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 5px solid #4f8cff;
+    box-shadow: 0 0 25px rgba(79,140,255,.35);
+}
+
+.about-image img:hover{
+
+    transform:scale(1.05);
+
+    transition:.3s;
+
+}
+
+.about-content {
+    flex: 2;
+    text-align: left;
+}
+
+.about-content h3 {
+    color: #4f8cff;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.about-content h1 {
+    font-size: 2.6rem;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    color:#9dbdff;
+    font-size:1.1rem;
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+.quote {
+    color: #8ab4ff;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    line-height: 1.8;
+    color: #d8d8d8;
+    margin-bottom: 18px;
+}
+
+.quick-info{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+
+    margin:25px 0;
+}
+
+.quick-info p{
+    background:#2d323c;
+    padding:8px 14px;
+    border-radius:20px;
+    margin:0;
+    font-size:.9rem;
+}
+
+.info-card{
+    margin:30px 0;
+
+    padding:20px;
+
+    background:#2d323c;
+
+    border-left:5px solid #4f8cff;
+
+    border-radius:12px;
+}
+
+.info-card h4{
+    margin-bottom:12px;
+}
+
+.info-card p{
+    margin-bottom:8px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+
+    margin-top:25px;
+}
+
+.skills span{
+    background:#4f8cff;
+    color:white;
+
+    padding:10px 18px;
+
+    border-radius:25px;
+
+    font-size:.9rem;
+
+    transition:.3s;
+}
+
+.skills span:hover{
+    transform:translateY(-4px);
+    background:#6ea2ff;
+}

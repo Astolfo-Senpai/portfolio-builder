@@ -84,12 +84,12 @@ function Blog() {
               Today
             </span>
 
-            <h3>Building My Portfolio</h3>
+            <h3>End of the third semester</h3>
 
             <p>
-              I'm continuing to improve my skills by creating projects
-              like this portfolio while exploring modern web technologies
-              and software development.
+              Ive been struggling this semester with my programming subjects, 
+              but I am determined to keep learning and improving my skills. 
+              I am excited to continue my journey in programming and web development.
             </p>
 
           </div>

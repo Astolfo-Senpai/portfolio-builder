@@ -47,7 +47,7 @@ function About() {
           </p>
 
           <p>
-            I'm passionate about creating websites, learning new technologies,
+            Im not too into coding but I am interested in learning new technologies,
             and continuously improving my programming skills through projects.
             During my first year, I explored Java, HTML, CSS, JavaScript,
             React, Git, and PostgreSQL while building applications for school
@@ -57,8 +57,6 @@ function About() {
           <p>
             Outside programming, I enjoy playing guitar, piano,
             gaming, and learning anything related to technology.
-            I enjoy challenging myself by creating projects that
-            help me become a better software developer.
           </p>
 
           {/* ========== QUICK INFO ========== */}

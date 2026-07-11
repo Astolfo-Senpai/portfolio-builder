@@ -1,30 +1,58 @@
 import "./Footer.css";
 
-function Footer(){
+function Footer() {
 
-    return(
+    return (
 
-        <footer>
+        <footer className="footer">
 
-            <h3>Thanks for visiting!</h3>
+            {/* ========== WINDOW ========== */}
 
-            <p>
-                I appreciate you taking the time to explore my portfolio.
-            </p>
+            <div className="footer-window">
 
-            <hr/>
+                {/* ========== TOP GLOW ========== */}
 
-            <p>
-                Built with ❤️ using React + Vite
-            </p>
+                <div className="footer-glow"></div>
 
-            <p>
-                © 2026 Dustin Elijah Mercado
-            </p>
+                {/* ========== CONTENT ========== */}
+
+                <h2>
+
+                    Thank You!
+
+                </h2>
+
+                <p>
+
+                    Thanks for taking the time to explore my portfolio.
+
+                    I hope you enjoyed learning more about me and my journey.
+
+                </p>
+
+                <div className="footer-divider"></div>
+
+                <div className="footer-info">
+
+                    <p>
+
+                        Built with React + Vite
+
+                    </p>
+
+                    <p>
+
+                        © 2026 Dustin Elijah Mercado
+
+                    </p>
+
+                </div>
+
+            </div>
 
         </footer>
 
-    )
+    );
 
 }
 

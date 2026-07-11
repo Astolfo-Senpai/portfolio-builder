@@ -2,21 +2,29 @@ import "./Navbar.css";
 
 function Navbar() {
   return (
-    <nav className="navbar">
-      <ul>
-        <li>
-          <a href="#about">About</a>
-        </li>
+    <header className="navbar">
 
-        <li>
-          <a href="#blog">Blog</a>
-        </li>
+      <nav>
 
-        <li>
-          <a href="#contact">Contact</a>
-        </li>
-      </ul>
-    </nav>
+        <ul>
+
+          <li>
+            <a href="#about">About</a>
+          </li>
+
+          <li>
+            <a href="#blog">Journey</a>
+          </li>
+
+          <li>
+            <a href="#contact">Contact</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+    </header>
   );
 }
 

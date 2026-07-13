@@ -21,7 +21,7 @@ function Blog() {
             <h3>Started College</h3>
 
             <p>
-              Began my Bachelor of Science in Information Technology at
+              Began my Bachelor of Science in Computer Science at
               National University. Excited to start learning programming
               and software development.
             </p>

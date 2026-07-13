@@ -33,10 +33,6 @@ function About() {
 
           <h1>Dustin Elijah Mercado</h1>
 
-          <p className="subtitle">
-            First-Year BS Information Technology Student
-          </p>
-
           <p className="quote">
             "SIX SEVEEEEN."
           </p>
@@ -63,7 +59,7 @@ function About() {
 
           <div className="quick-info">
 
-            <p>🎓 BSIT Student</p>
+            <p>🎓 BSCS Student</p>
 
             <p>💻 Web Development</p>
 
@@ -83,7 +79,7 @@ function About() {
 
             <p>Bachelor of Science in Information Technology</p>
 
-            <p>First-Year Student</p>
+            <p>Second-Year Student</p>
 
           </div>
 
